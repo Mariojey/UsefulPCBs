@@ -1,0 +1,14 @@
+History/
+__Previews/
+Project Logs for */
+Project Outputs for */
+*.PrjPcbStructure
+
+
+*~
+*.bak
+*.tmp
+*.log
+*.dat
+*.SchDocPreview
+*.PcbDocPreview
